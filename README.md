@@ -13,7 +13,7 @@
 - [Repository Layout](#repository-layout)
 
 ## Project Objective
-Before the telescopic sunspot record began around 1610, the main proxy for solar activity is the historical aurora. Low-latitude red auroras are triggered by geomagnetic storms that cluster near solar maximum, so a long, systematic catalogue of sightings carries a record of the solar cycle. This project asks whether the **~11-year Schwabe cycle is statistically recoverable** from sparse medieval East Asian auroral records, and estimates the dominant period using methods that make as few assumptions about the event rate as possible. The Korean record used here holds **788 events over 992–1779 CE** (roughly 787 years).
+Before the telescopic sunspot record began popular around 1610, the main measure for solar activity is the historical aurora. Low-latitude red auroras are triggered by geomagnetic storms that cluster near solar maximum, so a long, systematic catalogue of sightings carries a record of the solar cycle. This project asks whether the **~11-year Schwabe cycle is statistically recoverable** from sparse medieval East Asian auroral records, and estimates the dominant period using methods that make as few assumptions about the event rate as possible. The Korean record used here holds **788 events over 992–1779 CE** (roughly 787 years).
 
 ## Methods at a Glance
 The analysis runs in four stages, from a model-free look at the data to a full probabilistic model and back to model-free confirmation.
