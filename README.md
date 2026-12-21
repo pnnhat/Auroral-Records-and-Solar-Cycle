@@ -18,7 +18,7 @@ Before the telescopic sunspot record began popular around 1610, the main measure
 ## Methods at a Glance
 The analysis runs in four stages, from a model-free look at the data to a full probabilistic model and back to model-free confirmation.
 
-- **Exploratory (no model):** Annual-count and magnitude-weighted series, Lomb–Scargle periodograms, and Monte Carlo significance levels from 10,000 surrogate records.
+- **Exploratory (no model):** Annual count and magnitude weighted series, Lomb–Scargle periodograms, and Monte Carlo significance levels from 10,000 surrogate records.
 - **Simulation (feasibility):** Events simulated from a known non-homogeneous Poisson process (NHPP) by CDF inversion, then recovered. Injection-and-recovery tests give the minimum number of events needed to pin the period within ±0.5 yr (N₉₀, N₉₅), plus a one- vs two-harmonic misspecification check.
 - **Real-data model (NHPP + MCMC):** Events modelled as an NHPP with intensity `λ(t) = exp(β₀ + β₁ sin(ωt + φ))`. Parameters sampled with `emcee`; the period posterior read off the marginal for `P`.
 - **Model-free estimators:** **Bartlett point-process periodogram** and the **Quinn, Clarkson & McKilliam modified least-squares (SSMOD)** estimator, both working directly on event times with no rate model.
